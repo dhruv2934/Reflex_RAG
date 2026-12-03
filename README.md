@@ -79,7 +79,7 @@ The FAISS index is built in memory on startup; `ReflexRAG.ask()` can be called r
 | `CHUNK_OVERLAP` | 150 characters |
 | `TOP_K` | 3 |
 | `TEMPERATURE` | 1 |
-| `MAX_COMPLETION_TOKENS` | 1024 |
+| `MAX_COMPLETION_TOKENS` | 4096 |
 | `MAX_RETRIES` | 2 answer revisions per request |
 | `MAX_REWRITES` | 2 rewritten retrieval attempts per request |
 
